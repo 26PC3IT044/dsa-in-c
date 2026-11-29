@@ -6,4 +6,4 @@ Data structures and algorithms implemented in C.
 - [x] Linear search
 - [x] Max number in array
 - [x] Min number in array
-- [ ] Binary search
+- [x] Binary search
