@@ -8,7 +8,7 @@ Data structures and algorithms implemented in C.
 - [x] Min number in array
 - [x] Binary search
 - [x] Bubble sort
-- [ ] Selection sort
+- [x] Selection sort
 - [ ] Insertion sort
 - [ ] Second largest in array
 - [ ] Count frequency of elements
