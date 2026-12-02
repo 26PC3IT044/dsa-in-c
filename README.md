@@ -9,7 +9,7 @@ Data structures and algorithms implemented in C.
 - [x] Binary search
 - [x] Bubble sort
 - [x] Selection sort
-- [ ] Insertion sort
+- [x] Insertion sort
 - [ ] Second largest in array
 - [ ] Count frequency of elements
 - [ ] Stack using an array
