@@ -10,6 +10,6 @@ Data structures and algorithms implemented in C.
 - [x] Bubble sort
 - [x] Selection sort
 - [x] Insertion sort
-- [ ] Second largest in array
+- [x] Second largest in array
 - [ ] Count frequency of elements
 - [ ] Stack using an array
