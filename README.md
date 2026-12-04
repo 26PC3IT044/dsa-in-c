@@ -11,5 +11,5 @@ Data structures and algorithms implemented in C.
 - [x] Selection sort
 - [x] Insertion sort
 - [x] Second largest in array
-- [ ] Count frequency of elements
+- [x] Count frequency of elements
 - [ ] Stack using an array
