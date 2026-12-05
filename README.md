@@ -12,4 +12,4 @@ Data structures and algorithms implemented in C.
 - [x] Insertion sort
 - [x] Second largest in array
 - [x] Count frequency of elements
-- [ ] Stack using an array
+- [x] Stack using an array
