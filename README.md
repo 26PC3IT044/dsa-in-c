@@ -13,3 +13,26 @@ Data structures and algorithms implemented in C.
 - [x] Second largest in array
 - [x] Count frequency of elements
 - [x] Stack using an array
+- [ ] Queue using an array
+- [ ] Circular queue
+- [ ] Balanced parentheses (stack)
+- [ ] Reverse a string / palindrome check
+- [ ] Merge two sorted arrays
+- [ ] Remove duplicates from a sorted array
+- [ ] Singly linked list (insert at beginning, end, position)
+- [ ] Delete a node in a linked list
+- [ ] Reverse a linked list
+- [ ] Middle node of a linked list
+- [ ] Stack using a linked list
+- [ ] Queue using a linked list
+- [ ] Recursion: factorial
+- [ ] Recursion: Fibonacci
+- [ ] Recursion: power
+- [ ] Recursion: sum of digits
+- [ ] Doubly linked list
+- [ ] Circular linked list
+- [ ] Quick sort
+- [ ] Merge sort
+- [ ] Hashing basics
+- [ ] Binary search tree
+- [ ] Tree traversals (inorder, preorder, postorder)
