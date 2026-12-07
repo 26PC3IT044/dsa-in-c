@@ -13,7 +13,7 @@ Data structures and algorithms implemented in C.
 - [x] Second largest in array
 - [x] Count frequency of elements
 - [x] Stack using an array
-- [ ] Queue using an array
+- [x] Queue using an array
 - [ ] Circular queue
 - [ ] Balanced parentheses (stack)
 - [ ] Reverse a string / palindrome check
