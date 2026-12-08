@@ -14,7 +14,7 @@ Data structures and algorithms implemented in C.
 - [x] Count frequency of elements
 - [x] Stack using an array
 - [x] Queue using an array
-- [ ] Circular queue
+- [x] Circular queue
 - [ ] Balanced parentheses (stack)
 - [ ] Reverse a string / palindrome check
 - [ ] Merge two sorted arrays
