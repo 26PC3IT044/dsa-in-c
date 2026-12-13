@@ -18,7 +18,7 @@ Data structures and algorithms implemented in C.
 - [x] Balanced parentheses (stack)
 - [x] Reverse a string / palindrome check
 - [x] Merge two sorted arrays
-- [ ] Remove duplicates from a sorted array
+- [x] Remove duplicates from a sorted array
 - [ ] Singly linked list (insert at beginning, end, position)
 - [ ] Delete a node in a linked list
 - [ ] Reverse a linked list
