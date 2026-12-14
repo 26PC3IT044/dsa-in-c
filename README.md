@@ -19,7 +19,7 @@ Data structures and algorithms implemented in C.
 - [x] Reverse a string / palindrome check
 - [x] Merge two sorted arrays
 - [x] Remove duplicates from a sorted array
-- [ ] Singly linked list (insert at beginning, end, position)
+- [x] Singly linked list (insert at beginning, end, position)
 - [ ] Delete a node in a linked list
 - [ ] Reverse a linked list
 - [ ] Middle node of a linked list
