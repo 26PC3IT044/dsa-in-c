@@ -20,7 +20,7 @@ Data structures and algorithms implemented in C.
 - [x] Merge two sorted arrays
 - [x] Remove duplicates from a sorted array
 - [x] Singly linked list (insert at beginning, end, position)
-- [ ] Delete a node in a linked list
+- [x] Delete a node in a linked list
 - [ ] Reverse a linked list
 - [ ] Middle node of a linked list
 - [ ] Stack using a linked list
