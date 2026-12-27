@@ -25,7 +25,7 @@ Data structures and algorithms implemented in C.
 - [x] Middle node of a linked list
 - [x] Stack using a linked list
 - [x] Queue using a linked list
-- [ ] Recursion: factorial
+- [x] Recursion: factorial
 - [ ] Recursion: Fibonacci
 - [ ] Recursion: power
 - [ ] Recursion: sum of digits
