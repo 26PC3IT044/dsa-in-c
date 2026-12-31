@@ -28,7 +28,7 @@ Data structures and algorithms implemented in C.
 - [x] Recursion: factorial
 - [x] Recursion: Fibonacci
 - [x] Recursion: power
-- [ ] Recursion: sum of digits
+- [x] Recursion: sum of digits
 - [ ] Doubly linked list
 - [ ] Circular linked list
 - [ ] Quick sort
