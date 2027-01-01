@@ -29,7 +29,7 @@ Data structures and algorithms implemented in C.
 - [x] Recursion: Fibonacci
 - [x] Recursion: power
 - [x] Recursion: sum of digits
-- [ ] Doubly linked list
+- [x] Doubly linked list
 - [ ] Circular linked list
 - [ ] Quick sort
 - [ ] Merge sort
